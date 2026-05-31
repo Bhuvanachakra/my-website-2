@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .main1{
+            width: 100vw;
+            height: 100vh;
+            background-color: black;
+            position: relative;
+        }
+        .sub11{
+            width: 100vw;
+            height: 70vh;
+            background-color: red;
+            position: absolute;
+            top: 0;
+
+        }
+        .sub12{
+            width: 100vw;
+            height: 30vh;
+            background-color: blue;
+            position: absolute;
+            bottom: 0;
+            top: 70vh;
+        }
+        .sub11 img{
+            width: 100%;
+            height: 100%;
+        }
+        .sub12 img{
+            width: 100vw;
+            height: 75vh;
+            overflow: hidden;
+            top: 70vh;
+            transition: all 1s ease-in-out ;
+
+
+        }
+        .main1:hover .sub12{
+            height: 75vh;
+            top: 25vh;
+
+        }
+        .sub13{
+            
+            position: absolute;
+            top: 3vw;
+            color: azure;
+            font-size: x-large;
+            top: 2vh;
+            left: 3vw;
+            padding-left: 2vw;
+        }
+        .sub13 td{
+            padding-left: 70px;
+        }
+            .sub14{
+                width: 100vw;
+                height: 20vh;
+                position: absolute;
+                bottom: 30vh;
+                font-weight: bolder;
+                font-size: 100px;
+                text-align: center;
+                color: whitesmoke;
+                left: -5vw;
+            }
+            .main1:hover .sub14{
+                left: 0vw;
+                bottom: 15vh;
+                transition: all 1.5s ease-in-out ;
+
+
+            }
+            .sub15{
+                position: absolute;
+                top: 2vh;
+                left: 1vw;
+            }
+            .sub15 img{
+                width: 100px;
+                height: 100px;
+                position: relative;
+            }
+            .main2{
+                width: 100vw;
+                height: 100vh;
+               background-color:black;
+                position: relative;
+                
+
+                
+            }
+            .main2vedio{
+                width: 60vw;
+                height: 50vh;
+                object-fit: cover;
+                overflow: hidden;
+                position: absolute;
+                padding-left: 50vw;
+                display: block;
+            }
+            .main2 h2{
+                width: 50vw;
+                height: 50vh;
+                position: absolute;
+                top: 20%;
+                left: 5%;
+                width:35%;
+                color:whitesmoke;
+                font-size: 30px;
+                z-index: 10;
+                padding-left: 45vw;
+            }
+            .main2 h1{
+                width: 50vw;
+                height: 50vh;
+                position: absolute;
+                top: 5%;
+                left: 5%;
+                width:35%;
+                color:whitesmoke;
+                font-size: 50px;
+                z-index: 10;
+                padding-left: 50vw;
+            }
+            .main2 h3{
+                width: 50vw;
+                height: 50vh;
+                position: absolute;
+                top: 30%;
+                left: -3%;
+                width:49%;
+                color:whitesmoke;
+                font-size: 35px;
+                z-index: 10;
+                padding-left: 50vw;
+            }
+            .main2 h4{
+                width: 50vw;
+                height: 50vh;
+                position: absolute;
+                top: 35%;
+                left: 0%;
+                width:35%;
+                color:whitesmoke;
+                font-size: 60px;
+                z-index: 10;
+                padding-left: 60vw;
+            }
+            .main2 h5{
+                width: 50vw;
+                height: 50vh;
+                position: absolute;
+                top: 50%;
+                left: 0%;
+                width:35%;
+                color:whitesmoke;
+                font-size: 40px;
+                z-index: 10;
+                padding-left: 47vw;
+            }
+             
+            .main3{
+                width: 100vw;
+                height: 100vh;
+                background-color: black;
+                position: relative;
+            }
+            .sub31{
+                width: 100vw;
+                height: 100vh;
+                background-color: red;
+                left: 0;
+                position: absolute;
+            }
+            .box3{
+                width: 50vw;
+                height: 50vh;
+                background-color: blue;
+            }
+            .box3 img{
+                width: 50vw;
+                height: 50vh;
+                object-fit: cover;
+                transition: all 1s ease-in-out;
+            }
+            .box3 img:hover{
+                transform: scale3d(1.2,1.2,1.5);
+            }
+            .sub32{
+                width: 50vw;
+                height: 50vh;
+                background-color: green;
+                position: absolute;
+                top: 0;
+                right: 0;
+            }
+            .sub33{
+                width: 50vw;
+                height: 50vh;
+                background-color: yellow;
+                position: absolute;
+                bottom: 0;
+                left: 0;
+            }
+            .sub34{
+                width: 50vw;
+                height: 50vh;
+                background-color: cyan;
+                position: absolute;
+                bottom: 0;
+                right: 0;
+            }
+            .main4{
+                width:100vw ;
+                height: 50vh;
+                background-color: black;
+                color: beige;
+                text-align: center;
+            }
+            .main4 button{
+                width: 15vw;
+                height: 5vh;
+                background-color: red;
+                color: beige;
+                border:2px solid silver ;
+                border-radius: 5px;
+            }
+               
+                
+            
+                
+            
+    </style>
+</head>
+<body> 
+    <div class="main1">
+        <div class="sub11">
+            <img src="https://i.pinimg.com/736x/9d/30/47/9d30475dcb3d6c47b496bdaeb66448f7.jpg" alt="">
+        </div>
+        <div class="sub12">
+       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOxPQLE1RIxL6EsJNlvRMqJyuQ88bu_M6d1Q&s">
+        </div>
+       
+         
+            
+            <div class="sub13">
+            <table>
+                <tr>
+                    
+                    <td>Home  </td>
+                    <td>model  </td>
+                    <td>price  </td>
+                    <td> products </td>
+                </tr>
+            </table>
+        </div>
+        <div class="sub14">
+            M I N I  C O O P E R
+        </div>
+        <div class="sub15">
+            <img src="https://p7.hiclipart.com/preview/690/679/676/5bbc0b20d27fe.jpg" alt="">
+        </div>
+        </div>
+
+        <div class="main2">
+        <video src="minicooper.mp4" autoplay loop muted></video>
+        <div> 
+            <h1> "BIG LOVE"</h1>
+           
+
+               <h2>IF YOU SPEED UP ON CURVES</h2>
+             <h3>INSTEAD  OF  SLOWING  DOWN</h3>
+           <h4> YOU</h4>
+           <h5>PROBABLY OWN A MINI
+           </h5>
+        
+        </div>
+        </div>
+
+         <div class="main3">
+            <div class="box3 sub31">
+                <img src="https://images.openai.com/static-rsc-4/Bxu_43mbhfcm8NLd6P0CnkUPXZrwvsXHb5-v3zTGq04elR0J03gYUw_rTj3tS2mIZhQ7WqDOHcKHAbtcXe7jQaFrxPe7afX7tsKsLkkmsy7v9B1jVhOGX9-Lr_5F7uzXzD0u9Rl0_LTK7jNuysxL7gdyJSNFqiYhfP5ciLGeYpQs99qaGhuM6VRsLma4LcD6?purpose=fullsize" alt="">
+            </div>
+            <div class="box3 sub32">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.l7kD3pmefwR9mnusIwKc8AHaEo?cb=thfvnextfalcon&pid=Api" alt="">
+            </div>
+            <div class="box3 sub33">
+                <img src="https://i.pinimg.com/originals/5e/4f/51/5e4f51482ba8081e1368b6af43cc8944.jpg" alt="">
+            </div>
+            <div class="box3 sub34">
+                <img src="https://images.openai.com/static-rsc-4/tJXj3ZBj3sDI5s8O91oA9RgrFrH9og4ZrWfTbbgQqUT2Cx9Lc1tJzpTNvE6ZRaWEDieLDIamYhPo6DC7Jj40Qg2ltadNr7cWFirqgdyo5Ana1Zuel0U7P_6IbElUidI4ayCe5oWngDI704IRD4lCTTJzqVl3YLsZlOv4eZCuQqkWrr_pbk7MRvR3JsVRSAcK?purpose=fullsize" alt="">
+            </div>
+
+         </div>  
+         <div class="main4">
+            <br><br><br>
+            <button>EXPLORER</button>
+            <br><br><br>
+            <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium ad aperiam sapiente illum cum dolores voluptate repudiandae, animi sit rem, vel quibusdam excepturi rerum. Rem dolores obcaecati in fuga iusto!</p>
+           
+           
+            <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit quibusdam fugiat assumenda eum impedit excepturi corporis, ipsa recusandae, sapiente necessitatibus at minus voluptatibus neque iusto, laboriosam dicta animi cupiditate cum?</p>
+            <br>
+            <h2> minicooper@11.com</h2>
+        </div>
+</body>
+</html>
